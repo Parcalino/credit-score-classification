@@ -31,4 +31,6 @@ Komut çalışınca terminalde görünen yerel adresi tarayıcıda aç. Kaydedil
 
 Büyük TensorFlow/PyTorch modelleri ücretsiz bulut kaynak sınırlarına takılabilir. Yayına almadan önce uygulamayı yerelde çalıştırıp sonucu kontrol et.
 
+## Streamlit App
 
+[Open the live app](https://sgbdczwcyydgkto2d3ersk.streamlit.app/)
